@@ -1,0 +1,36 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# MCP OAuth tokens (mcp-remote stores these in ~/.mcp-auth; ignore if ever copied locally)
+.mcp-auth/
+mcp-auth/
+
+# ADK local state (sessions, eval history, may contain personal order/address data)
+.adk/
+*.db
+*.sqlite
+*.sqlite3
+**/eval_history/
+*.evalset_result.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
